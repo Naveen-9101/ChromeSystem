@@ -1,0 +1,168 @@
+:root {
+--bg-dark: #0f172a;
+--bg-light: #f8fafc;
+--text-dark: #f1f5f9;
+--text-light: #0f172a;
+--accent: #3b82f6;
+--accent-hover: #2563eb;
+--card-dark: #1e293b;
+--card-light: #ffffff;
+--muted-dark: #94a3b8;
+--muted-light: #475569;
+--danger: #ef4444;
+--success: #22c55e;
+}
+
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background-color: var(--bg-dark);
+color: var(--text-dark);
+transition: background 0.3s, color 0.3s;
+width: 320px;
+}
+
+body.light {
+background-color: var(--bg-light);
+color: var(--text-light);
+}
+
+header {
+padding: 1rem;
+background: var(--accent);
+color: white;
+text-align: center;
+border-radius: 0 0 1rem 1rem;
+}
+
+header h1 {
+font-size: 1.2rem;
+margin: 0;
+}
+
+header .subtitle {
+font-size: 0.8rem;
+opacity: 0.8;
+}
+
+#themeToggle {
+background: transparent;
+border: none;
+font-size: 1.2rem;
+cursor: pointer;
+position: absolute;
+top: 10px;
+right: 10px;
+color: white;
+transition: transform 0.2s;
+}
+
+#themeToggle:hover {
+transform: scale(1.1);
+}
+
+nav {
+display: flex;
+gap: 0.5rem;
+background: var(--card-dark);
+padding: 0.5rem;
+border-radius: 0.5rem;
+}
+
+body.light nav {
+background: var(--card-light);
+}
+
+nav button {
+flex: 1;
+padding: 0.4rem;
+border: none;
+cursor: pointer;
+border-radius: 0.4rem;
+background: var(--accent);
+color: white;
+font-weight: 500;
+transition: background 0.3s;
+}
+
+nav button:hover {
+background: var(--accent-hover);
+}
+
+section {
+padding: 0.8rem;
+}
+
+.card {
+background: var(--card-dark);
+border-radius: 0.5rem;
+padding: 0.8rem;
+margin-bottom: 0.8rem;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+body.light .card {
+background: var(--card-light);
+}
+
+input, textarea {
+width: 100%;
+padding: 0.5rem;
+border-radius: 0.4rem;
+border: 1px solid var(--muted-dark);
+background: transparent;
+color: inherit;
+}
+
+body.light input, body.light textarea {
+border-color: var(--muted-light);
+}
+
+button.primary {
+background: var(--success);
+border: none;
+padding: 0.5rem 1rem;
+color: white;
+border-radius: 0.4rem;
+cursor: pointer;
+font-weight: bold;
+transition: background 0.3s;
+}
+
+button.primary:hover {
+background: #16a34a;
+}
+
+button.danger {
+background: var(--danger);
+border: none;
+padding: 0.5rem 1rem;
+color: white;
+border-radius: 0.4rem;
+cursor: pointer;
+font-weight: bold;
+}
+
+button.danger:hover {
+background: #dc2626;
+}
+
+.task {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0.5rem;
+border-bottom: 1px solid var(--muted-dark);
+}
+
+.task.done {
+text-decoration: line-through;
+opacity: 0.6;
+}
+
+.quote {
+font-style: italic;
+font-size: 0.9rem;
+text-align: center;
+opacity: 0.9;
+}
